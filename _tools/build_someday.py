@@ -1,8 +1,9 @@
+import os
 #!/usr/bin/env python3
 # Builds the 8 Someday detail pages + rewrites window.SOMEDAY in trips.js
 import json, os, re, html
 from urllib.parse import quote
-ROOT = '/home/claude/travel'
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # repo root
 T = 'https://thumb.wikimedia.org/wikipedia/commons/thumb/'
 
 def th(path):  # "a/ab/File.jpg" -> 1280px thumb
