@@ -21,3 +21,10 @@
 - เพิ่มทริป: ใส่ `dict(slug=...)` ในลิสต์ `TRIPS` + เลขเดือนใน `MONTHS` แล้วรัน `python3 _tools/build_someday.py` (ต้องขึ้น "ok N")
 - แถว `money` ต้องรวมได้เท่ากับ `budgetMin` / `budgetMax` ไม่งั้นสคริปต์ฟ้อง
 - ลบทริป: เอา dict กับ MONTHS ออก แล้ว `git rm -r <slug>`
+
+## รูป (กันรูปหาย)
+- Wikimedia จำกัดการดึงรูปไปโชว์เว็บอื่น (HTTP 429) หน้าที่มีรูปเยอะเลยหายเป็นแถบ → รูปทั้งหมดเก็บไว้ใน `img/wm/` ในเว็บเราเอง
+- เขียนหน้าใหม่ใส่ URL `thumb.wikimedia.org/.../1280px-...` ได้ตามปกติ (build_someday.py ก็ด้วย) ทุกครั้งที่ push ขึ้น main GitHub Actions (`localize-images`) จะดึงรูปมาเก็บแล้วเปลี่ยนลิงก์ให้เอง แล้ว commit กลับมา → **ก่อนแก้ครั้งต่อไปต้อง `git pull` ก่อนเสมอ**
+- ความกว้างรูป thumb ต้องเป็นขนาดมาตรฐานเท่านั้น: 120 250 330 500 960 1280 1920 (ขนาดอื่นได้ 400)
+- เช็กรูปก่อน push: `python3 _tools/check_images.py` (ต้องขึ้น "ok") · เช็กยิงจริง: `--net`
+- ลิงก์เครดิต `commons.wikimedia.org/wiki/File:...` ไม่ต้องแตะ

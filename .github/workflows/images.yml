@@ -1,0 +1,25 @@
+name: localize-images
+# ทุกครั้งที่ push ขึ้น main: ดึงรูป Wikimedia มาเก็บใน img/wm/ แล้วเปลี่ยนลิงก์ (กันรูปหายเพราะโดน Wikimedia จำกัด 429)
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: images, cancel-in-progress: false }
+jobs:
+  localize:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow
+      - run: python3 _tools/localize_images.py
+      - run: python3 _tools/check_images.py
+      - name: commit
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -A img *.html */index.html trips.js
+          git diff --cached --quiet || (git commit -m "Localize Wikimedia images [bot]" && git pull --rebase origin main && git push)

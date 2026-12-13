@@ -6,10 +6,10 @@ import re, sys, hashlib, urllib.parse, urllib.request, pathlib, time, json
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 STD = {20,40,60,120,250,330,500,960,1280,1920,3840}
 WM = re.compile(r"https://(thumb|upload)\.wikimedia\.org/wikipedia/commons/[^\"'\s)<>]+")
-LOCAL = re.compile(r'''(?:src|href)=["']((?:\.\./)*img/[^"']+)["']''')
+LOCAL = re.compile(r'''["'](/img/[^"']+)["']''')
 def urls():
     for f in sorted(ROOT.rglob('*')):
-        if f.suffix not in ('.html', '.js', '.py') or '.git' in f.parts or f.name == 'check_images.py': continue
+        if f.suffix not in ('.html', '.js', '.py') or '.git' in f.parts or f.name in ('check_images.py', 'localize_images.py'): continue
         s = f.read_text(errors='ignore')
         for m in WM.finditer(s):
             if not m.group(0).endswith('/thumb/'): yield f, m.group(0)
@@ -17,7 +17,7 @@ def urls():
             T = re.search(r"const T='([^']+)'", s)
             if T:
                 for m in re.finditer(r"T\+'([^']+)'", s): yield f, T.group(1) + m.group(1)
-        for m in LOCAL.finditer(s): yield f, ('local', (f.parent / m.group(1)).resolve())
+        for m in LOCAL.finditer(s): yield f, ('local', ROOT / m.group(1).lstrip('/'))
 def offline(f, u):
     if isinstance(u, tuple): return None if u[1].exists() else 'ไม่มีไฟล์ ' + str(u[1])
     host = u.split('/')[2]; parts = u.split('/commons/')[1].split('/')
