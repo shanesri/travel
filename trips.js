@@ -11,7 +11,7 @@ window.TRIPS=[
   img:T+'4/47/Reflection_of_Tilicho_glacier_on_Tilicho_lake_at_4919_meters.jpg/1280px-Reflection_of_Tilicho_glacier_on_Tilicho_lake_at_4919_meters.jpg'},
  {slug:'sichuan',year:2027,name:'Snow & Spice',place:'เฉิงตู · ง้อไบ๊ · เล่อซาน · ชิงเฉิงซาน',country:'จีน',start:'2026-12-31',end:'2027-01-06',when:'31 ธ.ค. 2026 – 6 ม.ค. 2027',days:7,cost:44686,price:'~45k ฿ สองคน',status:'จองครบ',tags:['เคาท์ดาวน์','เดินเขาหิมะ','พระใหญ่','บาร์ริมน้ำ','หม่าล่า'],
   img:T+'4/4f/Golden_Summit_%28Jinding%29_%2817264931860%29.jpg/1280px-Golden_Summit_%28Jinding%29_%2817264931860%29.jpg'},
- {slug:'philippines',name:'Blue Hours',year:2027,place:'โมอัลโบอัล + ปังเลา',country:'ฟิลิปปินส์',start:'2027-04-10',end:'2027-04-17',when:'10 – 17 เม.ย.',days:8,cost:65000,price:'~65k ฿ สองคน',status:'แพลนแล้ว · ยังไม่จอง',tags:['ฟรีไดฟ์','ซาร์ดีน','เต่า'],
+ {slug:'philippines',name:'Blue Hours',year:2027,place:'กรุงเทพ – เซบู – โมอัลโบอัล – ปังเลา',country:'ฟิลิปปินส์',start:'2027-04-09',end:'2027-04-15',when:'9 – 15 เม.ย.',days:7,cost:52000,price:'~52k ฿ สองคน',status:'จองตั๋วแล้ว · ยังไม่จองที่พัก',tags:['ฟรีไดฟ์','ซาร์ดีน','เต่า'],
   img:T+'0/00/2014_11_Moalboal_21_sardine_run_%2816024303526%29.jpg/1280px-2014_11_Moalboal_21_sardine_run_%2816024303526%29.jpg'},
  {slug:'bali',year:2027,name:'Dolphins at Dawn',place:'ลอวีนา + เปอมูเตรัน + เมินจางัน',country:'อินโดนีเซีย',start:'2027-07-17',end:'2027-07-21',when:'~17 – 21 ก.ค.',days:5,cost:55000,price:'~55k ฿ สองคน',status:'ร่างแพลน',tags:['ว่ายกับโลมา','ฟรีไดฟ์','ดำน้ำทุกวัน'],
   img:T+'7/70/Ile_de_Menjangan.jpg/1280px-Ile_de_Menjangan.jpg'},
