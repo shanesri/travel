@@ -54,6 +54,19 @@
     a.lastChild.textContent=z.dataset.tab||(z.querySelector('h2')?.firstChild?.textContent||z.id).trim();
     li.appendChild(a);ol.appendChild(li);return a});
   zones[0].before(nav);
+  // desktop: arrows when tabs overflow, mouse wheel scrolls sideways, drag to scroll
+  const mk=(c,t)=>{const b=document.createElement('button');b.type='button';b.className='jarr '+c;b.textContent=t;b.setAttribute('aria-label',c==='l'?'แท็บก่อนหน้า':'แท็บถัดไป');nav.appendChild(b);
+    b.addEventListener('click',()=>ol.scrollBy({left:(c==='l'?-1:1)*ol.clientWidth*.7,behavior:'smooth'}));return b};
+  mk('l','‹');mk('r','›');
+  const edge=()=>{nav.classList.toggle('can-l',ol.scrollLeft>2);nav.classList.toggle('can-r',ol.scrollLeft+ol.clientWidth<ol.scrollWidth-2)};
+  ol.addEventListener('scroll',edge,{passive:true});addEventListener('resize',edge);edge();
+  ol.addEventListener('wheel',e=>{if(ol.scrollWidth<=ol.clientWidth||Math.abs(e.deltaX)>Math.abs(e.deltaY))return;e.preventDefault();ol.scrollLeft+=e.deltaY},{passive:false});
+  let dx=null,moved=false;
+  ol.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||ol.scrollWidth<=ol.clientWidth)return;dx={x:e.clientX,l:ol.scrollLeft};moved=false});
+  addEventListener('pointermove',e=>{if(!dx)return;const d=e.clientX-dx.x;if(Math.abs(d)>4){moved=true;ol.classList.add('drag')}if(moved)ol.scrollLeft=dx.l-d});
+  addEventListener('pointerup',()=>{dx=null;setTimeout(()=>ol.classList.remove('drag'))});
+  ol.addEventListener('click',e=>{if(moved){e.preventDefault();e.stopPropagation();moved=false}},true);
+  ol.addEventListener('dragstart',e=>e.preventDefault());
   const set=a=>{links.forEach(x=>x.removeAttribute('aria-current'));a.setAttribute('aria-current','true');ol.scrollTo({left:a.offsetLeft-ol.clientWidth/2+a.clientWidth/2,behavior:'smooth'})};
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)set(links[zones.indexOf(e.target)])}),{rootMargin:'-40% 0px -55% 0px'});
   zones.forEach(z=>io.observe(z));
