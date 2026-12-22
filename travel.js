@@ -42,14 +42,22 @@
     el.textContent=d>1?'อีก '+d+' วัน':d===1?'พรุ่งนี้!':d>=-10?'กำลังเที่ยว':'';
   });
 })();
-// v2 pages: sticky jump tabs highlight + open a day when jumped to
+// v2 pages: tabs are built from the <section class="zone" data-tab="…"> blocks on the page
+// (add/remove a section and its tab follows; emoji comes from the section's .ze sticker)
 (function(){
-  const nav=document.querySelector('.jump');
-  if(nav){const links=[...nav.querySelectorAll('a')];const map=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));
-    const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.removeAttribute('aria-current'));const a=map.get(e.target.id);if(a){a.setAttribute('aria-current','true');nav.scrollTo({left:a.offsetLeft-nav.clientWidth/2+a.clientWidth/2,behavior:'smooth'})}}})},{rootMargin:'-45% 0px -50% 0px'});
-    document.querySelectorAll('.zone').forEach(z=>io.observe(z));
-    addEventListener('scroll',()=>{if(innerHeight+scrollY>=document.documentElement.scrollHeight-4){const a=links[links.length-1];links.forEach(x=>x.removeAttribute('aria-current'));a.setAttribute('aria-current','true')}},{passive:true});}
-  function openHash(){const h=location.hash.slice(1);const el=h&&document.getElementById(h);if(el&&el.tagName==='DETAILS')el.open=true}
-  document.querySelectorAll('.daystrip a').forEach(a=>a.addEventListener('click',()=>{const el=document.getElementById(a.getAttribute('href').slice(1));if(el)el.open=true}));
-  window.addEventListener('hashchange',openHash);openHash();
+  const zones=[...document.querySelectorAll('section.zone[id]')];if(zones.length<2)return;
+  const nav=document.createElement('nav');nav.className='jump';nav.setAttribute('aria-label','ไปหมวด');
+  const ol=document.createElement('ol');nav.appendChild(ol);
+  const links=zones.map(z=>{const li=document.createElement('li'),a=document.createElement('a');a.href='#'+z.id;
+    const e=z.querySelector('.ze'),cs=getComputedStyle(z);a.style.setProperty('--z',cs.getPropertyValue('--z'));a.style.setProperty('--zs',cs.getPropertyValue('--zs'));
+    a.innerHTML=(e?'<span class="je" aria-hidden="true">'+e.textContent+'</span>':'')+'<span></span>';
+    a.lastChild.textContent=z.dataset.tab||(z.querySelector('h2')?.firstChild?.textContent||z.id).trim();
+    li.appendChild(a);ol.appendChild(li);return a});
+  zones[0].before(nav);
+  const set=a=>{links.forEach(x=>x.removeAttribute('aria-current'));a.setAttribute('aria-current','true');ol.scrollTo({left:a.offsetLeft-ol.clientWidth/2+a.clientWidth/2,behavior:'smooth'})};
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)set(links[zones.indexOf(e.target)])}),{rootMargin:'-40% 0px -55% 0px'});
+  zones.forEach(z=>io.observe(z));
+  addEventListener('scroll',()=>{if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)set(links[links.length-1])},{passive:true});
+  const openHash=()=>{const el=document.getElementById(location.hash.slice(1));if(el&&el.tagName==='DETAILS')el.open=true};
+  addEventListener('hashchange',openHash);openHash();
 })();

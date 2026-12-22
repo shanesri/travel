@@ -8,7 +8,7 @@
 <meta name="description" content="แพลนเที่ยวเสฉวน 7 วัน: เคาท์ดาวน์เฉิงตู ยอดทองง้อไบ๊ พระใหญ่เล่อซาน หน้าเขาชิงเฉิงซาน บาร์ริมน้ำจิ่วเหยี่ยนเฉียว">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Noto+Serif+Thai:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../travel.css">
+<link rel="stylesheet" href="../travel.css?v=20261222c">
 <style>
 :root{--accent:#A8322A;--accent-soft:#F4E2D8;--jade:#A8322A;--gold:#B8862B;--ridge:#D8C3A8}
 .profile{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 10px 6px;margin-top:18px}
@@ -46,10 +46,8 @@
   <div><b><span data-t="start" data-countdown="2026-12-31"></span></b><span data-t="startLbl">เริ่ม 31 ธ.ค.</span></div>
 </div>
 
-<nav class="jump" aria-label="ไปหมวด"><a href="#plan">🗓 ตาราง</a><a href="#note">📒 โน้ต</a><a href="#check">✅ Check List</a><a href="#fly">✈️ ตั๋วบิน</a><a href="#stay">🏨 ที่พัก</a><a href="#food">🍜 ของกิน</a><a href="#money">💰 งบ</a></nav>
-<section class="zone" id="plan">
-<header class="zhead"><span class="ze" aria-hidden="true">🗓</span><h2>ตารางเที่ยว 7 วัน<small>แตะวันไหนก็กระโดดไปวันนั้น · เวลาจีน (เร็วกว่าไทย 1 ชม.) · แตะชื่อจีนเพื่อก๊อปไปวางใน Didi / Apple Maps</small></h2></header>
-<ol class="daystrip"><li><a href="#d1"><b>1</b><span>31 ธ.ค.</span><em>เฉิงตู</em></a></li><li><a href="#d2"><b>2</b><span>1 ม.ค.</span><em>ย้ายไปง้อไบ๊</em></a></li><li><a href="#d3"><b>3</b><span>2 ม.ค.</span><em>ยอดทองง้อไบ๊ 3,079 ม.</em></a></li><li><a href="#d4"><b>4</b><span>3 ม.ค.</span><em>พระใหญ่เล่อซาน</em></a></li><li><a href="#d5"><b>5</b><span>4 ม.ค.</span><em>ย้ายไปชิงเฉิงซาน</em></a></li><li><a href="#d6"><b>6</b><span>5 ม.ค.</span><em>กลับเฉิงตู</em></a></li><li><a href="#d7"><b>7</b><span>6 ม.ค.</span><em>มื้อเช้าโลคอล</em></a></li></ol>
+<section class="zone" id="plan" data-tab="ตาราง">
+<header class="zhead"><span class="ze" aria-hidden="true">🗓</span><h2>ตารางเที่ยว 7 วัน<small>เวลาจีน (เร็วกว่าไทย 1 ชม.) · แตะชื่อจีนเพื่อก๊อปไปวางใน Didi / Apple Maps</small></h2></header>
 <div class="tools"><button class="btn" id="expand" type="button">ขยายทุกวัน</button><button class="btn" id="field" type="button" aria-pressed="false">โหมดหน้างาน (ซ่อนรูป)</button></div>
 <section class="profile" aria-label="ความสูงตลอดเส้นทาง">
   <svg viewBox="0 0 700 220" role="img" aria-label="กราฟความสูง: เฉิงตู 500 เมตร, เป้ากั๋ว 550 เมตร, ยอดทอง 3,079 เมตร, เล่อซาน 360 เมตร, หน้าเขาชิงเฉิงซาน 1,260 เมตร, เฉิงตู 500 เมตร, สนามบินเทียนฟู่">
@@ -211,9 +209,9 @@
   </div>
 </details>
 </section>
-<section class="zone" id="note">
+<section class="zone paper" id="note" data-tab="โน้ต">
 <header class="zhead"><span class="ze" aria-hidden="true">📒</span><h2>โน้ตหน้างาน<small>ที่อยู่ให้ Didi · สถานีรถไฟ · เส้นตาย · ประโยคยื่นจอ — ชื่อจีนแตะก๊อปได้</small></h2></header>
-<div class="notebook pocket">
+<div class="pocket">
   <h3>ที่อยู่สำหรับ Didi</h3>
   <div class="scroll"><table>
     <tbody>
@@ -248,12 +246,12 @@
   </ul>
 </div>
 </section>
-<section class="zone" id="check">
+<section class="zone" id="check" data-tab="Check List">
 <header class="zhead"><span class="ze" aria-hidden="true">✅</span><h2>Check List<small>เรียงตามลำดับที่ต้องทำ · ติ๊กได้ (จำไว้ในเครื่องตัวเอง) · เพื่อนจะลอกทริปไล่ตามนี้ได้เลย</small></h2></header>
 <div class="progress" aria-live="polite"><div class="pbar"><i id="pfill"></i></div><span id="ptext"></span></div>
 <div class="card" id="checklist"><h3 class="bk">✓ จองเสร็จแล้ว</h3><ul class="check"><li><input type="checkbox" id="b1" checked data-done><label for="b1"><b>ตั๋วเครื่องบิน</b> <span class="ok">✓ จองแล้ว</span><small>ขาไป Spring 9C7502 BKK → TFU (PNR BMxxxx) · ขากลับ Thai Airways TG 619 TFU → BKK พ 6 ม.ค. 15:05–17:20 (Traveloka 1420574579 · PNR 2Jxxxx · จ่ายแล้ว ฿13,540.96 · โหลด 23 กก./คน) · ไฟลต์ช่วงปีใหม่เต็มเร็ว เพื่อนที่จะไปตามจอง 2–3 เดือนก่อน</small></label></li><li><input type="checkbox" id="b2" checked data-done><label for="b2"><b>ที่พัก 6 คืน 5 ที่</b> <span class="ok">✓ จองแล้ว</span><small>Trip.com รวม ฿10,077.52 · จ่ายแล้ว ฿4,317.96 · Pay Later ฿5,759.56 (ตัดบัตร 29–30 ธ.ค.) · ดูตารางที่พักข้างล่าง</small></label></li><li><input type="checkbox" id="b20" checked data-done><label for="b20"><b>รถไฟ 5 ขา</b> <span class="ok">✓ ออกตั๋วครบ</span><small>Trip.com รวม ฿2,443.12 · เลขขบวน ตู้ ที่นั่ง อยู่ในตารางรายวัน · ดูรายการรถไฟข้างล่าง</small></label></li></ul><h3 class="bk">⏰ ก่อนบิน (ทำได้เลยตอนนี้)</h3><ul class="check"><li><input type="checkbox" id="b23"><label for="b23"><b>เช็กวงเงินบัตรที่ใช้จองโรงแรม</b> <span class="due">ก่อน 29 ธ.ค.</span><small>Pay Later จะตัด ฿2,011.50 (Atour เฉิงตู) วันที่ 29 ธ.ค. และ ฿3,748.06 (Atour ง้อไบ๊) วันที่ 30 ธ.ค. รวม ฿5,759.56</small></label></li><li><input type="checkbox" id="b24"><label for="b24"><b>เช็กเงินคืนโรงแรมชิงเฉิงใบเก่า ฿1,621.74</b> <span class="due">ตอนนี้</span><small>ดูว่าเข้าบัตรแล้ว และในแอป Trip.com ใบจองเก่าไม่ค้างสถานะ Active</small></label></li><li><input type="checkbox" id="b25"><label for="b25"><b>เช็กเมลยืนยัน Spring 9C7502</b> <span class="due">ก่อน 31 ธ.ค.</span><small>อยู่คนละอีเมลกับตั๋วขากลับ หาให้เจอ เช็กราคากับที่นั่ง · พกพาสปอร์ตทั้ง 2 เล่ม ใช้เช็กอินทุกโรงแรม</small></label></li><li><input type="checkbox" id="b3"><label for="b3"><b>ประกันเดินทาง</b> <span class="due">ก่อน 31 ธ.ค.</span><small>ให้คุ้มครองการเดินเขาด้วย</small></label></li><li><input type="checkbox" id="b4"><label for="b4"><b>ผูกบัตรกับ Alipay + WeChat Pay</b> <span class="due">ก่อน 31 ธ.ค.</span><small>ร้านเล็ก Didi รถบัสอุทยาน Metro จ่ายผ่านแอปเกือบหมด ลองจ่ายสักรายการก่อนไป</small></label></li><li><input type="checkbox" id="b5"><label for="b5"><b>eSIM</b> <span class="due">ก่อน 31 ธ.ค.</span><small>เลือกแบบโรมมิ่งผ่านฮ่องกง ใช้ Google / LINE ได้ ไม่ต้องใช้ VPN</small></label></li><li><input type="checkbox" id="b21"><label for="b21"><b>เลือกที่นั่งคู่ TG 619</b> <span class="due">ตอนนี้</span><small>เอารหัส PNR 6 หลักของการบินไทยจากอีตั๋ว Traveloka ไปกด Manage Booking ในแอป/เว็บ Thai Airways</small></label></li><li><input type="checkbox" id="b22"><label for="b22"><b>ขอ Full Refund ตั๋ว Thai Lion เดิม (EHxxxx)</b> <span class="due">ตอนนี้</span><small>สายการบินยกเลิกรอบ SL933 วันพุธเอง ขอคืนเงินเต็มได้ · ตามจนเงินเข้า</small></label></li><li><input type="checkbox" id="b7"><label for="b7"><b>ลางาน 4–6 ม.ค.</b> <span class="due">ตอนนี้</span><small>😅</small></label></li></ul><h3 class="bk">🚄 รถไฟ — ออกตั๋วครบแล้ว</h3><ul class="check"><li><input type="checkbox" id="t1" checked data-done><label for="t1"><b>1 ม.ค. 10:25–11:35 เฉิงตูตะวันออก → เอ๋อเหมยซาน</b> <span class="ok">✓ ออกตั๋วแล้ว</span><small>ชั้น 1 ตู้ 01 · 004A/004C · ประตู A23 · Booking 1622932742977254 · ฿1,158.86</small></label></li><li><input type="checkbox" id="t2" checked data-done><label for="t2"><b>3 ม.ค. 10:29–10:51 เอ๋อเหมยซาน → เล่อซาน</b> <span class="ok">✓ ออกตั๋วแล้ว</span><small>ชั้น 1 ตู้ 01 · 007C/007D · Booking 1622932742983453 · ฿254.56</small></label></li><li><input type="checkbox" id="t3" checked data-done><label for="t3"><b>4 ม.ค. 09:32–10:18 เล่อซาน → เฉิงตูตะวันออก</b> <span class="ok">✓ ออกตั๋วแล้ว</span><small>ชั้น 2 ตู้ 05 · 013A/013B · Booking 1622933418181916 · ฿641.90 · ต่อ Metro สาย 2 ไปซีผู่ ไม่ต้องจอง</small></label></li><li><input type="checkbox" id="t4" checked data-done><label for="t4"><b>4 ม.ค. 12:31–13:00 ซีผู่ → ชิงเฉิงซาน (C731)</b> <span class="ok">✓ ออกตั๋วแล้ว</span><small>ชั้น 2 ตู้ 01 · 001A/001C · ประตู 2 · Booking 1622933410471353 · ฿193.90</small></label></li><li><input type="checkbox" id="t5" checked data-done><label for="t5"><b>5 ม.ค. 11:00–11:24 ชิงเฉิงซาน → ซีผู่ (C722)</b> <span class="ok">✓ ออกตั๋วแล้ว</span><small>ชั้น 2 ตู้ 01 · 001A/001C · Booking 1622933410469969 · ฿193.90 · ต่อ Metro สาย 2 ไปหนิวหวังเมี่ยว</small></label></li></ul><p class="muted" style="font-size:14px">เลขขบวนในเมล Trip.com บางขา (K6199 / K6190 / T3362) ให้เช็กเลขจริงกับประตูขึ้นรถในแอปหรือบอร์ดสถานีวันเดินทางอีกครั้ง</p><h3 class="bk">🎟 ตั๋วเข้าสถานที่ (จองออนไลน์ใช้พาสปอร์ต)</h3><ul class="check"><li><input type="checkbox" id="b13"><label for="b13"><b>ง้อไบ๊: ตั๋วเข้า + รถบัสอุทยาน</b> <span class="due">จอง 1–3 วันก่อน 2 ม.ค. (30 ธ.ค. – 1 ม.ค.)</span><small>ต้องจองล่วงหน้า ไม่ใช่ซื้อหน้างาน — จำกัด 8,000 คน/วัน (ลานจอดเหลยต้งผิง + กระเช้ายอดทองกำลังปรับปรุง) และ 2 ม.ค. เป็นวันหยุดปีใหม่จีน · จองใน Trip.com หรือมินิโปรแกรม WeChat 峨眉山景区 · กระเช้าจินติ่งซื้อที่สถานีกระเช้า</small></label></li><li><input type="checkbox" id="b14"><label for="b14"><b>พระใหญ่เล่อซาน</b> <span class="due">จอง 1–3 วันก่อน</span><small>จองรอบบ่าย 13:00 · ถ้าจะล่องเรือดูพระทั้งองค์ ซื้อตั๋วเรือแยก</small></label></li><li><input type="checkbox" id="b16"><label for="b16"><b>หน้าเขาชิงเฉิงซาน + เรือ + กระเช้า</b> <span class="due">ซื้อวันนั้นได้</span><small>วันจันทร์ไม่ใช่วันหยุด คนน้อย</small></label></li><li><input type="checkbox" id="b15"><label for="b15"><b>พิพิธภัณฑ์จินซา หรือ พิพิธภัณฑ์เฉิงตู</b> <span class="due">จอง 1 วันก่อน (4 ม.ค.)</span><small>จินซามีค่าเข้า ซื้อหน้างานได้ · พิพิธภัณฑ์เฉิงตูฟรีแต่ต้องจองผ่าน WeChat</small></label></li></ul><h3 class="bk">🎒 ของที่ต้องเตรียม</h3><ul class="check"><li><input type="checkbox" id="b17"><label for="b17"><b>โหลดแอป</b><small>Apple Maps (นำทาง) · Didi (เรียกรถ) · Dianping (หาร้าน) · Trip.com (รถไฟ) · WeChat (มินิโปรแกรมจองตั๋ว)</small></label></li><li><input type="checkbox" id="b18"><label for="b18"><b>ของกันหนาว + แผ่นกันลื่นรองเท้า</b><small>ยอดง้อไบ๊ติดลบ บันไดเป็นน้ำแข็ง · แผ่นกันลื่นซื้อที่ตีนเขาได้</small></label></li><li><input type="checkbox" id="b19"><label for="b19"><b>พาสปอร์ตอายุเหลือ 6 เดือนขึ้นไป</b><small>คนไทยเข้าจีนไม่ต้องขอวีซ่า อยู่ได้ไม่เกิน 30 วัน · ใช้สแกนรถไฟ ตั๋วเข้า และคืนภาษี</small></label></li></ul></div>
 </section>
-<section class="zone" id="fly">
+<section class="zone" id="fly" data-tab="ตั๋วบิน">
 <header class="zhead"><span class="ze" aria-hidden="true">✈️</span><h2>ตั๋วเครื่องบิน<small>ไป-กลับสุวรรณภูมิทั้งคู่ · จองแล้วทั้งสองขา</small></h2></header>
 <article class="ticket">
   <div class="tmain">
@@ -272,7 +270,7 @@
   <div class="tstub"><div class="tno">TG 619</div><ul class="tinfo"><li><span>ที่นั่ง</span><b>เลือกในแอป TG</b></li><li><span>PNR</span><b>2Jxxxx</b></li><li><span>Traveloka</span><b>1420574579</b></li><li><span>ปิดเคาน์เตอร์</span><b>~14:05</b></li></ul></div>
 </article>
 </section>
-<section class="zone" id="stay">
+<section class="zone" id="stay" data-tab="ที่พัก">
 <header class="zhead"><span class="ze" aria-hidden="true">🏨</span><h2>ที่พัก 6 คืน 5 ที่<small>ชื่อจีนแตะก๊อปไปวางใน Didi / ยื่นให้คนขับ · กดเบอร์โทรได้เลย</small></h2></header>
 <div class="hotels">
 <article class="hcard"><div class="hdate"><b>31 ธ.ค.</b><span>1 คืน</span></div><div class="hbody"><h3>Atour สวนเจียวจื่อ</h3><span class="zh">成都南站交子公园亚朵酒店</span><ul class="tags"><li>เดินไปตึกแฝด</li><li>มื้อดึกฟรี</li><li>ไม่รวมอาหารเช้า</li><li>Pay Later ตัด 29 ธ.ค.</li><li>ยกเลิกฟรีก่อน 12:00 31 ธ.ค.</li></ul><div class="hfoot"><a href="tel:+862862280888">📞 +86-28-62280888</a><b>฿2,011.50</b></div></div></article>
@@ -283,7 +281,7 @@
 <div class="hsum"><span>รวม 6 คืน (จ่ายแล้ว 4,317.96 · Pay Later 5,759.56)</span><b>฿10,077.52</b></div>
 </div>
 </section>
-<section class="zone" id="food">
+<section class="zone" id="food" data-tab="ของกิน">
 <header class="zhead"><span class="ze" aria-hidden="true">🍜</span><h2>ของกิน & ของฝาก<small>แตะชื่อจีนที่ขีดเส้นใต้เพื่อก๊อป · กดการ์ดเพื่อดูคลิป</small></h2></header>
 <div class="cloth"><div class="menu">
 <div class="mtitle"><small>Sichuan</small>เมนูประจำทริป<span>· กินหม่าล่าทุกมื้อ ·</span></div>
@@ -344,7 +342,7 @@
 </div>
 </div>
 </section>
-<section class="zone" id="money">
+<section class="zone" id="money" data-tab="งบ">
 <header class="zhead"><span class="ze" aria-hidden="true">💰</span><h2>งบ<small>สองคนรวมกัน · ตั๋วเครื่องบิน ที่พัก รถไฟ คือราคาจริง ที่เหลือประมาณ</small></h2></header>
 <div class="card"><ul class="bars"><li><div class="bl"><b>ตั๋วเครื่องบิน</b><span>ขาไป Spring 11,726 (โหลด 20 กก.) + ขากลับการบินไทย TG 619 13,541 (โหลด 23 กก. · จ่ายแล้ว) · ตั๋ว Thai Lion เดิมรอคืนเงินเต็ม</span></div><div class="bv">25,267</div><div class="bb"><i style="width:100.0%"></i></div></li><li><div class="bl"><b>ที่พัก</b><span>6 คืน 5 ที่ · ยืนยันแล้ว</span></div><div class="bv">10,078</div><div class="bb"><i style="width:39.9%"></i></div></li><li><div class="bl"><b>รถไฟ</b><span>5 ขา · ออกตั๋วแล้ว</span></div><div class="bv">2,443</div><div class="bb"><i style="width:9.7%"></i></div></li><li><div class="bl"><b>ค่าเข้า</b><span>ง้อไบ๊ (ตั๋ว+รถบัส+กระเช้า) · พระใหญ่ · หน้าเขาชิงเฉิง (เรือ+กระเช้า) · พิพิธภัณฑ์</span></div><div class="bv">~4,000</div><div class="bb"><i style="width:15.8%"></i></div></li><li><div class="bl"><b>Didi / Metro</b><span>ในเมือง + เอาท์เล็ต + Metro ไปสนามบิน</span></div><div class="bv">~1,500</div><div class="bb"><i style="width:5.9%"></i></div></li><li><div class="bl"><b>อาหาร + บาร์</b><span>7 วัน</span></div><div class="bv">~6,500</div><div class="bb"><i style="width:25.7%"></i></div></li><li><div class="bl"><b>อื่นๆ</b><span>eSIM · ประกัน · แผ่นกันลื่น (ไม่รวมช้อปปิ้ง)</span></div><div class="bv">~2,000</div><div class="bb"><i style="width:7.9%"></i></div></li></ul></div>
 <div class="total"><span>รวมทั้งทริป</span><b data-t="costFull">~51,788 ฿</b></div>
@@ -352,8 +350,8 @@
 </section>
 <footer>ภาพสถานที่จาก Wikimedia Commons (เครดิตใต้ภาพ) · ปกคลิปจาก YouTube ของเจ้าของคลิป · <a href="../">กลับหน้ารวมทริป</a></footer>
 </main>
-<script src="../trips.js"></script>
-<script src="../travel.js"></script>
+<script src="../trips.js?v=20261222c"></script>
+<script src="../travel.js?v=20261222c"></script>
 <script>
 // remember checklist ticks on this device · items marked data-done are booked and always stay ticked
 (function(){const box=[...document.querySelectorAll('#checklist input')],f=document.getElementById('pfill'),t=document.getElementById('ptext');
