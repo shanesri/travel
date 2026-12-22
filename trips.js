@@ -9,7 +9,7 @@ const T='https://thumb.wikimedia.org/wikipedia/commons/thumb/';
 window.TRIPS=[
  {slug:'act',year:2026,name:'Thin Air',place:'Annapurna Circuit + Tilicho',country:'เนปาล',start:'2026-04-06',end:'2026-04-19',when:'6 – 19 เม.ย. 2026',days:14,cost:108000,price:'~54k ฿ ต่อคน',tags:['เทรค 5,416 ม.','Thorong La','ทะเลสาบ Tilicho'],
   img:'/img/wm/1280px-Reflection-of-Tilicho-glacier-on-Tilicho-lake-at-4919-6b2c3b04.webp'},
- {slug:'sichuan',year:2027,name:'Snow & Spice',place:'เฉิงตู · ง้อไบ๊ · เล่อซาน · ชิงเฉิงซาน',country:'จีน',start:'2026-12-31',end:'2027-01-06',when:'31 ธ.ค. 2026 – 6 ม.ค. 2027',days:7,cost:51807,price:'~52k ฿ สองคน',status:'จองครบ',tags:['เคาท์ดาวน์','เดินเขาหิมะ','พระใหญ่','บาร์ริมน้ำ','หม่าล่า'],
+ {slug:'sichuan',year:2027,name:'Snow & Spice',place:'เฉิงตู · ง้อไบ๊ · เล่อซาน · ชิงเฉิงซาน',country:'จีน',start:'2026-12-31',end:'2027-01-06',when:'31 ธ.ค. 2026 – 6 ม.ค. 2027',days:7,cost:51788,price:'~52k ฿ สองคน',status:'จองครบ',tags:['เคาท์ดาวน์','เดินเขาหิมะ','พระใหญ่','บาร์ริมน้ำ','หม่าล่า'],
   img:'/img/wm/1280px-Golden-Summit-28Jinding-29-2817264931860-29-0e435267.webp'},
  {slug:'philippines',name:'Philippines Freedive & Scuba',year:2027,place:'กรุงเทพ – เซบู – ปังเลา, โบโฮล',country:'ฟิลิปปินส์',start:'2027-04-09',end:'2027-04-15',when:'9 – 15 เม.ย.',days:7,cost:64000,price:'~64k ฿ สองคน',status:'จองตั๋วแล้ว · ยังไม่จองที่พัก',tags:['ฟรีไดฟ์','สคูบา','เต่า'],
   img:'/img/wm/1280px-Balicasag-Marine-Sanctuary-2C-Bohol-2C-Philippines-01-db251bc1.webp'},
