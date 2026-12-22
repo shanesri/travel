@@ -8,25 +8,29 @@
 <meta name="description" content="ฟรีไดฟ์ + สคูบา ปังเลา โบโฮล 7 วัน 6 คืน 9–15 เม.ย. 2027: บาลิคาซัก ปามิลากัน Napaling ลิงทาร์เซียร์ Chocolate Hills">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Noto+Serif+Thai:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../travel.css">
+<link rel="stylesheet" href="../travel.css?v=20261222c">
 <style>
 :root{--accent:#1F5E8C;--accent-soft:#DCE8F1}
+.zone#spot{--z:#17808A;--zs:#D5EEF0}
 .bk{font-size:18px;margin:22px 0 4px}.bk:first-child{margin-top:4px}
 .due{font-size:12px;font-weight:600;color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:1px 8px;white-space:nowrap}
 .ok{font-size:12px;font-weight:600;color:#2E7D4F}
-.route{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:15px;margin-top:18px}
+.route{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:15px;margin:0 0 14px}
 .route span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px}
 .route i{font-style:normal;color:var(--soft)}
-.do{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin-top:14px}
-.do article{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.do{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.do article{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 2px 0 var(--zs)}
 .do article img{aspect-ratio:16/10;object-fit:cover;width:100%}
 .do .b{padding:12px 14px}.do h3{font-size:19px}.do p{margin:4px 0 0;font-size:15px}
-.do .where{font-size:13px;color:var(--soft)}
+.do .where{font-size:13px;color:var(--z);font-weight:600}
 .do .credit{padding:0 14px 10px;margin:0}
-.food{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin-top:14px}
+.do article:not(:has(img)) .b{border-top:6px solid var(--zs)}
+.food{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin-top:16px}
 .food figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
 .food img{aspect-ratio:4/3;object-fit:cover;width:100%}
 .food figcaption{padding:10px 14px}
+.pocket ul{margin:0;padding-left:18px}.pocket li{margin:5px 0;line-height:1.55}
+.pocket h3{font-size:17px;margin:18px 0 6px}.pocket h3:first-child{margin-top:2px}
 </style>
 </head>
 <body data-slug="philippines">
@@ -44,22 +48,10 @@
   <div><b>4 วัน</b><span>ได้ลงน้ำ</span></div>
   <div><b><span data-t="start" data-countdown="2027-04-09"></span></b><span data-t="startLbl">เริ่ม 9 เม.ย.</span></div>
 </div>
+<section class="zone" id="plan" data-tab="ตาราง">
+<header class="zhead"><span class="ze" aria-hidden="true">🗓</span><h2>ตารางเที่ยว 7 วัน<small>เวลาฟิลิปปินส์ (เร็วกว่าไทย 1 ชม.) · แตะแต่ละวันดูตารางเต็ม</small></h2></header>
 <div class="route"><span>ดอนเมือง</span><i>✈</i><span>เซบู</span><i>🚕 + ⛴ 2 ชม.</i><span>ตักบิลารัน</span><i>🚐 35 นาที</i><span>ปังเลา</span><i>⛴ 2 ชม.</i><span>เซบู · มักตัน</span><i>✈</i><span>ดอนเมือง</span></div>
-<div class="tools">
-  <button class="btn" id="expand" type="button">ขยายทุกวัน</button>
-  <button class="btn" id="field" type="button" aria-pressed="false">โหมดหน้างาน (ซ่อนรูป)</button>
-  <a class="btn" href="#flight">ไฟลต์</a><a class="btn" href="#do">ที่ต้องไป</a><a class="btn" href="#eat">ของกิน</a><a class="btn" href="#copy">ต้องจองอะไร</a><a class="btn" href="#money">งบ</a>
-</div>
-
-<h2 id="flight">ไฟลต์<small>Cebu Pacific บินตรง · จองแล้วทั้งสองขา · 2 ผู้ใหญ่</small></h2>
-<div class="card">
-  <div class="muted" style="font-size:14px">แพ็กเกจ GO Basic · ถือขึ้นเครื่องคนละ 10 กก. · <b>ยังไม่มีกระเป๋าโหลด</b> (ต้องซื้อ CEB Special Baggage ใส่ถุงฟิน ดูเช็กลิสต์) · DMK = ดอนเมือง Terminal 1 · CEB = มักตัน-เซบู Terminal 2 · เวลาเป็นเวลาท้องถิ่น (ฟิลิปปินส์เร็วกว่าไทย 1 ชม.)</div>
-  <div class="leg"><div><div class="c">DMK</div>06:35 · T1</div><div class="m">5J 5959 · PNR FMxxxx<br>ศ 9 เม.ย. 2027 · 4 ชม. 5 น.</div><div class="rt"><div class="c">CEB</div>11:40 · T2</div></div>
-  <div class="leg"><div><div class="c">CEB</div>03:35 · T2</div><div class="m">5J 5958 · PNR EMxxxx<br>พฤ 15 เม.ย. 2027 · 4 ชม.</div><div class="rt"><div class="c">DMK</div>06:35 · T1</div></div>
-  <p class="muted" style="font-size:13px;margin:6px 0 0">จ่ายจริง: ขาไป 8,738 บาท · ขากลับ 11,047.08 เปโซ (~5,900 บาท) · รวม ~14,638 บาท สองคน</p>
-</div>
-
-<h2>รายวัน<small>แตะแต่ละวันดูตารางเต็ม · เวลาฟิลิปปินส์ (เร็วกว่าไทย 1 ชม.)</small></h2>
+<div class="tools"><button class="btn" id="expand" type="button">ขยายทุกวัน</button><button class="btn" id="field" type="button" aria-pressed="false">โหมดหน้างาน (ซ่อนรูป)</button></div>
 <details class="day">
   <summary><img class="ph" loading="lazy" src="/img/wm/1280px-Alona-Beach-2C-Panglao-panoramio-de12603d.webp" alt="ลงเซบู → ปังเลา">
     <div class="head"><div class="n">1</div><div><div class="date">ศุกร์ 9 เม.ย.</div><div class="place">ลงเซบู → เรือข้ามไปปังเลา</div><p class="gist">บิน 5J 5959 ถึงเที่ยง แท็กซี่ไปท่าเรือ นั่ง OceanJet 2 ชม. เย็นเดินเล่นหาด Alona</p><p class="stay">🛏 ปังเลา (คืนที่ 1/6)</p></div><div class="chev">⌄</div></div>
@@ -109,8 +101,70 @@
   <p class="credit">ภาพ: <a href="https://commons.wikimedia.org/wiki/File:Alona_Beach,_Panglao_-_panoramio.jpg" target="_blank" rel="noopener">Jeroen36 · CC BY 3.0</a> · Wikimedia Commons · ภาพประกอบ</p>
   <div class="sched"><div class="row"><div class="t">01:00</div><div class="what">ออกจากโรงแรม</div></div><div class="row"><div class="t">01:15–01:30</div><div class="what">ถึง CEB Terminal 2 เช็กอิน โหลดถุงฟิน Oversized</div></div><div class="row"><div class="t">03:35</div><div class="what">5J 5958 ออกจาก CEB</div></div><div class="row"><div class="t">06:35 (ไทย)</div><div class="what">ถึงดอนเมือง Terminal 1 · กลับบ้านนอนยาว</div></div></div>
 </details>
-
-<h2 id="do">ที่ต้องไป ต้องทำ<small>Cebu = เกาะที่บินลง · Bohol = อีกเกาะ · Panglao = เกาะเล็กติดโบโฮล ต่อกันด้วยสะพาน</small></h2>
+</section>
+<section class="zone paper" id="note" data-tab="โน้ต">
+<header class="zhead"><span class="ze" aria-hidden="true">📒</span><h2>โน้ตหน้างาน<small>เส้นตาย · เวลาเรือ · ของที่ต้องจ่ายเงินสด — สรุปจากตารางเที่ยว</small></h2></header>
+<div class="pocket">
+  <h3>เส้นตายห้ามพลาด</h3>
+  <ul>
+    <li><b>9 เม.ย.</b> ถึงดอนเมือง 04:00 · เคาน์เตอร์ปิดก่อนบิน ~1 ชม. · OceanJet รอบ 14:00 (ตกรอบเอา 15:20)</li>
+    <li><b>10 เม.ย.</b> ออกเรือไปบาลิคาซัก 06:00 · บ่ายลมแรง</li>
+    <li><b>12 เม.ย.</b> ออกจากปังเลาไม่เกิน 12:30 · ทาร์เซียร์ปิดรับคน 15:30 (วันอาทิตย์ 15:00)</li>
+    <li><b>14 เม.ย.</b> OceanJet กลับรอบ 14:00 หรือ 15:20 อย่าเลื่อนไปรอบดึก เผื่อเรือยกเลิก</li>
+    <li><b>15 เม.ย.</b> ออกจากโรงแรมมักตัน 01:00 · ถึง CEB T2 ไม่เกิน 01:15–01:30 · ไฟลต์ 03:35</li>
+  </ul>
+  <h3>เรือ OceanJet (Cebu Pier 1 ⇄ Tagbilaran Port)</h3>
+  <ul>
+    <li>~2 ชม. · Tourist ~960 เปโซ/คน/เที่ยว · จองที่ oceanjet.net</li>
+    <li>9 เม.ย. เป็นวันหยุดราชการฟิลิปปินส์ (Araw ng Kagitingan) เรือแน่น · ตารางปี 2026 ตัดรอบบ่อย</li>
+    <li>ท่าเรือตักบิลารัน → ปังเลา ~35 นาที · Pier 1 ↔ สนามบิน/มักตัน ~30–45 นาที (Grab)</li>
+  </ul>
+  <h3>จ่ายเงินสดเปโซ</h3>
+  <ul>
+    <li>ค่าเรือเล็ก + ค่าเขตอนุรักษ์บาลิคาซัก · ค่าเข้า Napaling · ร้านแถวหาด</li>
+  </ul>
+  <h3>ดำน้ำ</h3>
+  <ul>
+    <li>จองกับร้านฟรีไดฟ์ อย่าจองทัวร์ snorkel ทั่วไป บังคับใส่เสื้อชูชีพ ดำลงไม่ได้</li>
+    <li>Scuba 13 เม.ย. พกบัตร + logbook · จบไดฟ์เที่ยงถึงไฟลต์ 03:35 วันที่ 15 พักบนบก ~39.5 ชม.</li>
+  </ul>
+</div>
+</section>
+<section class="zone" id="check" data-tab="Check List">
+<header class="zhead"><span class="ze" aria-hidden="true">✅</span><h2>Check List<small>เรียงตามลำดับที่ต้องทำ · ติ๊กได้ (จำไว้ในเครื่องตัวเอง)</small></h2></header>
+<div class="progress" aria-live="polite"><div class="pbar"><i id="pfill"></i></div><span id="ptext"></span></div>
+<div class="card" id="checklist"><h3 class="bk">✓ จองเสร็จแล้ว</h3><ul class="check"><li><input type="checkbox" id="f1" checked data-done><label for="f1"><b>ตั๋วเครื่องบิน DMK ⇄ CEB</b> <span class="ok">✓ จองแล้ว</span><small>Cebu Pacific GO Basic 2 คน · ขาไป 5J 5959 ศ 9 เม.ย. 06:35 (PNR FMxxxx) · ขากลับ 5J 5958 พฤ 15 เม.ย. 03:35 (PNR EMxxxx) · ยังไม่มีกระเป๋าโหลด</small></label></li><li><input type="checkbox" id="pp1" checked data-done><label for="pp1"><b>พาสปอร์ตทั้งสองคน</b> <span class="ok">✓ เช็กแล้ว</span><small>หมดอายุ 30 เม.ย. 2034 เหลือเกิน 6 เดือนสบาย · คนไทยเข้าฟิลิปปินส์ไม่ต้องขอวีซ่า อยู่ได้ 30 วัน</small></label></li></ul><h3 class="bk">ต้องทำเลย</h3><ul class="check"><li><input type="checkbox" id="sb1"><label for="sb1"><b>ถุงฟินยาว: CEB Special Baggage ขาไป (FMxxxx)</b> <span class="due">ทำเลย</span><small>ถุงฟิน 110 × 25 × 15 ซม. ~10 กก. ใบเดียวแชร์ 2 คน · เว็บ/แอป Cebu Pacific → Manage Booking → Continue as Guest → PNR FMxxxx → ซื้อ CEB Special Baggage 1 ชิ้น (20 กก. · ยาวได้ถึง 203 ซม.) PHP 3,500 · <b>ห้ามซื้อกระเป๋าโหลดปกติ</b> ยาวได้แค่ 99 ซม. · ซื้อได้ถึง 2 ชม. ก่อนบิน</small></label></li><li><input type="checkbox" id="sb2"><label for="sb2"><b>ถุงฟินยาว: CEB Special Baggage ขากลับ (EMxxxx)</b> <span class="due">ทำเลย</span><small>PNR แยกกัน ต้องเข้า Manage Booking อีกรอบด้วย EMxxxx · CEB Special Baggage 1 ชิ้น PHP 3,500</small></label></li><li><input type="checkbox" id="dv1"><label for="dv1"><b>โรงเรียน/ไกด์ฟรีไดฟ์บนปังเลา</b> <span class="due">จองล่วงหน้า</span><small>ล็อกคิวบาลิคาซัก (จำกัดโควต้าต่อวัน) · เทียบแพ็กเกจ Line Training / Fun Freedive (Pamilacan, Virgin Island) / Shore Dive Napaling</small></label></li><li><input type="checkbox" id="dv2"><label for="dv2"><b>ร้าน Scuba 2 ไดฟ์ เช้า 13 เม.ย.</b> <span class="due">จองล่วงหน้า</span><small>พกบัตรสคูบา + logbook · ถ้าไม่มีบัตรต้องเป็น Discover Scuba</small></label></li><li><input type="checkbox" id="h1"><label for="h1"><b>ที่พักปังเลา 9–14 เม.ย. (5 คืน)</b> <span class="due">จองเลย</span><small>แถวหาด Alona · เลือกแบบยกเลิกฟรี · สงกรานต์ไทย + วันหยุดฟิลิปปินส์ ห้องเต็มเร็ว</small></label></li><li><input type="checkbox" id="h2"><label for="h2"><b>ที่พักมักตัน 14–15 เม.ย. (1 คืน)</b> <span class="due">จองเลย</span><small>ห่างสนามบิน 5–7 นาที เช่น Goldberry Suites &amp; Hotel Mactan / Travelbee Airport Inn · ออกจากโรงแรมตี 1</small></label></li><li><input type="checkbox" id="l1"><label for="l1"><b>ลางาน 9 และ 12 เม.ย.</b> <span class="due">ตอนนี้</span><small>13–15 เป็นวันหยุดสงกรานต์ · กลับถึงเช้า 15 ได้พัก 1 วัน</small></label></li></ul><h3 class="bk">จองก่อนไป 2–4 สัปดาห์</h3><ul class="check"><li><input type="checkbox" id="fe1"><label for="fe1"><b>เรือ OceanJet 2 เที่ยว</b> <span class="due">2–4 สัปดาห์ก่อน</span><small>9 เม.ย. Cebu Pier 1 → ตักบิลารัน รอบ 14:00 (สำรอง 15:20) · 14 เม.ย. ตักบิลารัน → Cebu รอบ 14:00 หรือ 15:20 · oceanjet.net · Tourist ~960 เปโซ/คน/เที่ยว</small></label></li><li><input type="checkbox" id="tr1"><label for="tr1"><b>รถเหมาครึ่งวันเที่ยวบก 13 เม.ย.</b> <span class="due">1–2 สัปดาห์ก่อน</span><small>Chocolate Hills + Bilar + Loboc · จองผ่านโรงแรม · วันที่ 12 ไปทาร์เซียร์ใช้รถคันเดียวกันได้</small></label></li></ul><h3 class="bk">จองหน้างาน</h3><ul class="check"><li><input type="checkbox" id="b9"><label for="b9"><b>มอไซ / รถ</b> <span class="due">หน้างาน</span><small>เช่ามอไซที่โรงแรม ไป Napaling ~15 นาที · Grab ที่เซบู</small></label></li></ul><h3 class="bk">ของที่ต้องเตรียม</h3><ul class="check"><li><input type="checkbox" id="b11"><label for="b11"><b>ลงทะเบียน eTravel</b> <span class="due">ภายใน 72 ชม. ก่อนบิน</span><small>ลงทะเบียนเข้าฟิลิปปินส์ออนไลน์ ฟรี ได้ QR โชว์ตอนเข้าเมือง</small></label></li><li><input type="checkbox" id="b12"><label for="b12"><b>ใบขับขี่สากล (IDP)</b> <span class="due">ก่อนบิน</span><small>ขี่มอไซที่นั่นต้องมี ไม่งั้นโดนเรียก/ประกันไม่จ่าย · ใส่หมวกด้วย</small></label></li><li><input type="checkbox" id="b13"><label for="b13"><b>ประกันเดินทาง</b> <span class="due">ก่อนบิน</span><small>ให้คุ้มครองฟรีไดฟ์ + สคูบา</small></label></li><li><input type="checkbox" id="b14"><label for="b14"><b>eSIM / ซิมท้องถิ่น</b> <span class="due">ก่อนบิน</span><small></small></label></li><li><input type="checkbox" id="b15"><label for="b15"><b>เงินสดเปโซ</b> <span class="due">แลกก่อนไป + ที่สนามบิน</span><small>ค่าเขตอนุรักษ์ ค่าเรือเล็ก Napaling ร้านแถวหาด จ่ายเงินสดเกือบหมด</small></label></li><li><input type="checkbox" id="b16"><label for="b16"><b>อุปกรณ์ดำน้ำ</b> <span class="due">ก่อนบิน</span><small>ฟินยาวใส่ถุงฟิน (โหลด Special Baggage) · หน้ากาก สน็อร์เกิล ชุด ทุ่น+ธง ถือขึ้นเครื่อง ≤10 กก./คน · ครีมกันแดดไม่ทำร้ายปะการัง · ยาแก้เมาเรือ</small></label></li></ul></div>
+</section>
+<section class="zone" id="fly" data-tab="ตั๋วบิน">
+<header class="zhead"><span class="ze" aria-hidden="true">✈️</span><h2>ตั๋วเครื่องบิน<small>Cebu Pacific บินตรง · จองแล้วทั้งสองขา · 2 ผู้ใหญ่</small></h2></header>
+<article class="ticket">
+  <div class="tmain">
+    <div class="tair"><b>Cebu Pacific</b><span>ศ 9 เม.ย. 2027 · ขาไป</span></div>
+    <div class="troute"><div><div class="c">DMK</div><div class="tt">06:35 (ไทย)</div><div class="tn">ดอนเมือง T1</div></div><div class="tmid"><span class="plane" aria-hidden="true">✈</span><small>5J 5959 · 4 ชม. 5 น.</small></div><div class="rt"><div class="c">CEB</div><div class="tt">11:40</div><div class="tn">มักตัน-เซบู T2</div></div></div>
+    <ul class="tinfo"><li><span>ตั๋ว</span><b>GO Basic · บินตรง</b></li><li><span>ถือขึ้น</span><b>10 กก./คน</b></li><li><span>โหลด</span><b>ยังไม่มี</b></li><li><span>จ่ายแล้ว</span><b>฿8,738 (2 คน)</b></li></ul>
+  </div>
+  <div class="tstub"><div class="tno">5J 5959</div><ul class="tinfo"><li><span>PNR</span><b>FMxxxx</b></li><li><span>ถึงสนามบิน</span><b>04:00</b></li><li><span>ปิดเคาน์เตอร์</span><b>~05:35</b></li></ul></div>
+</article>
+<article class="ticket">
+  <div class="tmain">
+    <div class="tair"><b>Cebu Pacific</b><span>พฤ 15 เม.ย. 2027 · ขากลับ</span></div>
+    <div class="troute"><div><div class="c">CEB</div><div class="tt">03:35</div><div class="tn">มักตัน-เซบู T2</div></div><div class="tmid"><span class="plane" aria-hidden="true">✈</span><small>5J 5958 · 4 ชม.</small></div><div class="rt"><div class="c">DMK</div><div class="tt">06:35 (ไทย)</div><div class="tn">ดอนเมือง T1</div></div></div>
+    <ul class="tinfo"><li><span>ตั๋ว</span><b>GO Basic · บินตรง</b></li><li><span>ถือขึ้น</span><b>10 กก./คน</b></li><li><span>โหลด</span><b>ยังไม่มี</b></li><li><span>จ่ายแล้ว</span><b>₱11,047.08 (~฿5,900)</b></li></ul>
+  </div>
+  <div class="tstub"><div class="tno">5J 5958</div><ul class="tinfo"><li><span>PNR</span><b>EMxxxx</b></li><li><span>ถึงสนามบิน</span><b>01:15–01:30</b></li></ul></div>
+</article>
+<p class="muted" style="font-size:14px">ถุงฟินยาว 110 × 25 × 15 ซม. ต้องซื้อ CEB Special Baggage แยกทีละ PNR (ดู Check List) · รวมค่าตั๋ว ~14,638 บาท สองคน</p>
+</section>
+<section class="zone" id="stay" data-tab="ที่พัก">
+<header class="zhead"><span class="ze" aria-hidden="true">🏨</span><h2>ที่พัก 6 คืน 2 ที่<small>ปังเลา 5 คืน + มักตัน 1 คืน · ยังไม่ได้จอง</small></h2></header>
+<div class="hotels">
+<article class="hcard"><div class="hdate"><b>9–14 เม.ย.</b><span>5 คืน</span></div><div class="hbody"><h3>ปังเลา แถวหาด Alona</h3><ul class="tags"><li>ยังไม่จอง</li><li>ใกล้ร้านดำน้ำ</li><li>ท่าเรือออกบาลิคาซัก</li><li>~2,200–2,800/คืน</li><li>เลือกแบบยกเลิกฟรี</li></ul><div class="hfoot"><span class="muted">ราคาประมาณ (2 คน)</span><b>~11,000 – 14,000</b></div></div></article>
+<article class="hcard"><div class="hdate"><b>14–15 เม.ย.</b><span>1 คืน</span></div><div class="hbody"><h3>มักตัน ใกล้สนามบิน</h3><ul class="tags"><li>ยังไม่จอง</li><li>ห่างสนามบิน 5–7 นาที</li><li>เช่น Goldberry Suites &amp; Hotel Mactan / Travelbee Airport Inn</li><li>ไว้อาบน้ำงีบก่อนบินตีสาม</li></ul><div class="hfoot"><span class="muted">ราคาประมาณ (2 คน)</span><b>~1,200 – 1,800</b></div></div></article>
+<div class="hsum"><span>รวม 6 คืน · ยังไม่จอง</span><b>~12,200 – 15,800</b></div>
+</div>
+</section>
+<section class="zone" id="spot" data-tab="ที่ดำน้ำ">
+<header class="zhead"><span class="ze" aria-hidden="true">🐢</span><h2>ที่ดำน้ำ &amp; ที่เที่ยว<small>Cebu = เกาะที่บินลง · Bohol = อีกเกาะ · Panglao = เกาะเล็กติดโบโฮล ต่อกันด้วยสะพาน</small></h2></header>
 <div class="do">
   <article><img loading="lazy" src="/img/wm/1280px-Balicasag-Marine-Sanctuary-2C-Bohol-2C-Philippines-01-db251bc1.webp" alt=""><div class="b"><div class="where">ปังเลา · ต้องไปกับร้านฟรีไดฟ์ · จำกัดคน/วัน</div><h3>บาลิคาซัก ⭐</h3><p>กำแพงดิ่งลึก เต่าเขียว ฝูง Jackfish — ห้ามพลาด</p></div><p class="credit">ภาพ: <a href="https://commons.wikimedia.org/wiki/File:Balicasag_Marine_Sanctuary,_Bohol,_Philippines_01.jpg" target="_blank" rel="noopener">Marie Antoinette Calvez · CC BY-SA 4.0</a></p></article>
   <article><div class="b"><div class="where">ปังเลา · เรือ ~1 ชม.</div><h3>เกาะปามิลากัน</h3><p>แนวปะการังสมบูรณ์ คนน้อยกว่า ลุ้นโลมาระหว่างทางช่วงเช้า</p></div></article>
@@ -119,51 +173,47 @@
   <article><img loading="lazy" src="/img/wm/1280px-Chocolate-Hills-Bohol-1-86fd2a13.webp" alt=""><div class="b"><div class="where">Carmen โบโฮล · ~1 ชม. 15 นาที</div><h3>Chocolate Hills</h3><p>เนินเขากลมเป็นร้อยลูก ขึ้นจุดชมวิวช่วงแสงเย็น</p></div><p class="credit">ภาพ: <a href="https://commons.wikimedia.org/wiki/File:Chocolate_Hills_Bohol_1.jpg" target="_blank" rel="noopener">Lady01v · CC BY-SA 4.0</a></p></article>
 </div>
 <div class="yt-row"><a class="yt" href="https://www.youtube.com/watch?v=1SnbB3vUID4" target="_blank" rel="noopener"><div class="im"><img loading="lazy" src="https://i.ytimg.com/vi/1SnbB3vUID4/hqdefault.jpg" alt=""></div><div class="cap"><b>ฟรีไดฟ์กับเต่าที่บาลิคาซัก</b>ดูคลิปบน YouTube</div></a></div>
-
-<h2 id="eat">ของกิน</h2>
-<div class="food">
-  <figure><img loading="lazy" src="/img/wm/1280px-Lechon-Cebu-1-6b575333.webp" alt=""><figcaption><b>Lechon (เลชอน)</b> หมูหันสูตรเซบู หนังกรอบ ไส้ยัดตะไคร้ ไม่ต้องจิ้มซอส · ร้านดังในเซบูอย่าง Rico's Lechon / Zubuchon แวะได้เย็นวันที่ 14 ก่อนเข้าโรงแรมมักตัน<br><span class="credit">ภาพ: <a href="https://commons.wikimedia.org/wiki/File:Lechon_Cebu_1.jpg" target="_blank" rel="noopener">Bim24 · CC BY-SA 4.0</a></span></figcaption></figure>
-  <figure><img loading="lazy" src="/img/wm/1280px-KINILAW-28Carcar-2C-Cebu-29-7c4d1541.webp" alt=""><figcaption><b>Kinilaw (คินิลอว์)</b> ปลาดิบหมักน้ำส้มสายชู มะนาว พริก หอมแดง คล้ายเซวิเช่ · กินริมหาดหลังดำน้ำ<br><span class="credit">ภาพ: <a href="https://commons.wikimedia.org/wiki/File:KINILAW_(Carcar,_Cebu).jpg" target="_blank" rel="noopener">whologwhy · CC BY 2.0</a></span></figcaption></figure>
-</div>
-<div class="card"><ul class="dish">
+</section>
+<section class="zone" id="food" data-tab="ของกิน">
+<header class="zhead"><span class="ze" aria-hidden="true">🍽</span><h2>ของกิน &amp; ของฝาก<small>กินริมหาดหลังดำน้ำ</small></h2></header>
+<div class="cloth"><div class="menu">
+<div class="mtitle"><small>Cebu · Bohol</small>เมนูประจำทริป<span>· ซีฟู้ดริมหาดหลังดำน้ำ ·</span></div>
+<div class="bubble"><b>🐷 Lechon หมูหันสูตรเซบู</b><br>หนังกรอบ ไส้ยัดตะไคร้ ไม่ต้องจิ้มซอส · Rico's Lechon / Zubuchon แวะได้เย็นวันที่ 14 ก่อนเข้าโรงแรมมักตัน</div>
+<section class="course"><h3>ต้องลอง</h3>
+<ul class="dish">
   <li><b>Sutukil</b> — ซีฟู้ดเลือกเองแล้วสั่งได้ 3 แบบ: ย่าง (sugba) ต้ม (tula) หรือดิบ (kilaw)</li>
   <li><b>Puso</b> — ข้าวห่อใบมะพร้าวสาน กินคู่ของย่างทุกร้าน</li>
   <li><b>Halo-halo</b> — น้ำแข็งไสใส่ทุกอย่าง ไอติมอูเบะ (มันม่วง) แก้ร้อนเดือนเมษา</li>
   <li><b>Sisig / Adobo</b> — กับข้าวพื้นฐานฟิลิปปินส์ หาได้ทุกร้าน</li>
+</ul></section>
+<section class="course"><h3>ร้าน &amp; ของฝาก</h3>
+<ul class="dish">
   <li><b>ของฝาก</b> — มะม่วงอบแห้งเซบู · Calamay กับ Peanut Kisses ของโบโฮล</li>
   <li><b>ร้านในปังเลา</b> — Bohol Bee Farm อาหารออร์แกนิกกับไอติมดอกไม้ วิวทะเล</li>
-</ul></div>
-
-<h2>ที่พัก<small>ยังไม่ได้จอง · ราคาประมาณ (2 คน)</small></h2>
-<div class="card scroll"><table>
-  <thead><tr><th>คืน</th><th>ที่พัก</th><th class="r">บาท (ประมาณ)</th></tr></thead>
-  <tbody>
-    <tr><td>9–14 เม.ย.<span class="sub">5 คืน</span></td><td>ปังเลา แถวหาด Alona<span class="sub">ใกล้ร้านดำน้ำ ท่าเรือออกบาลิคาซัก · ~2,200–2,800/คืน</span></td><td class="r">~11,000 – 14,000</td></tr>
-    <tr><td>14–15 เม.ย.<span class="sub">1 คืน</span></td><td>มักตัน ใกล้สนามบิน 5–7 นาที<span class="sub">เช่น Goldberry Suites &amp; Hotel Mactan / Travelbee Airport Inn · ไว้อาบน้ำงีบก่อนบินตีสาม</span></td><td class="r">~1,200 – 1,800</td></tr>
-  </tbody>
-</table></div>
-
-<h2 id="copy">สิ่งที่ต้องจอง & เตรียม<small>เรียงตามลำดับที่ต้องทำ · ติ๊กได้ (จำไว้ในเครื่องตัวเอง)</small></h2>
-<div class="card" id="checklist"><h3 class="bk">จองเสร็จแล้ว</h3><ul class="check"><li><input type="checkbox" id="f1" checked data-done><label for="f1"><b>ตั๋วเครื่องบิน DMK ⇄ CEB</b> <span class="ok">✓ จองแล้ว</span><small>Cebu Pacific GO Basic 2 คน · ขาไป 5J 5959 ศ 9 เม.ย. 06:35 (PNR FMxxxx) · ขากลับ 5J 5958 พฤ 15 เม.ย. 03:35 (PNR EMxxxx) · ยังไม่มีกระเป๋าโหลด</small></label></li><li><input type="checkbox" id="pp1" checked data-done><label for="pp1"><b>พาสปอร์ตทั้งสองคน</b> <span class="ok">✓ เช็กแล้ว</span><small>หมดอายุ 30 เม.ย. 2034 เหลือเกิน 6 เดือนสบาย · คนไทยเข้าฟิลิปปินส์ไม่ต้องขอวีซ่า อยู่ได้ 30 วัน</small></label></li></ul><h3 class="bk">ต้องทำเลย</h3><ul class="check"><li><input type="checkbox" id="sb1"><label for="sb1"><b>ถุงฟินยาว: CEB Special Baggage ขาไป (FMxxxx)</b> <span class="due">ทำเลย</span><small>ถุงฟิน 110 × 25 × 15 ซม. ~10 กก. ใบเดียวแชร์ 2 คน · เว็บ/แอป Cebu Pacific → Manage Booking → Continue as Guest → PNR FMxxxx → ซื้อ CEB Special Baggage 1 ชิ้น (20 กก. · ยาวได้ถึง 203 ซม.) PHP 3,500 · <b>ห้ามซื้อกระเป๋าโหลดปกติ</b> ยาวได้แค่ 99 ซม. · ซื้อได้ถึง 2 ชม. ก่อนบิน</small></label></li><li><input type="checkbox" id="sb2"><label for="sb2"><b>ถุงฟินยาว: CEB Special Baggage ขากลับ (EMxxxx)</b> <span class="due">ทำเลย</span><small>PNR แยกกัน ต้องเข้า Manage Booking อีกรอบด้วย EMxxxx · CEB Special Baggage 1 ชิ้น PHP 3,500</small></label></li><li><input type="checkbox" id="dv1"><label for="dv1"><b>โรงเรียน/ไกด์ฟรีไดฟ์บนปังเลา</b> <span class="due">จองล่วงหน้า</span><small>ล็อกคิวบาลิคาซัก (จำกัดโควต้าต่อวัน) · เทียบแพ็กเกจ Line Training / Fun Freedive (Pamilacan, Virgin Island) / Shore Dive Napaling</small></label></li><li><input type="checkbox" id="dv2"><label for="dv2"><b>ร้าน Scuba 2 ไดฟ์ เช้า 13 เม.ย.</b> <span class="due">จองล่วงหน้า</span><small>พกบัตรสคูบา + logbook · ถ้าไม่มีบัตรต้องเป็น Discover Scuba</small></label></li><li><input type="checkbox" id="h1"><label for="h1"><b>ที่พักปังเลา 9–14 เม.ย. (5 คืน)</b> <span class="due">จองเลย</span><small>แถวหาด Alona · เลือกแบบยกเลิกฟรี · สงกรานต์ไทย + วันหยุดฟิลิปปินส์ ห้องเต็มเร็ว</small></label></li><li><input type="checkbox" id="h2"><label for="h2"><b>ที่พักมักตัน 14–15 เม.ย. (1 คืน)</b> <span class="due">จองเลย</span><small>ห่างสนามบิน 5–7 นาที เช่น Goldberry Suites &amp; Hotel Mactan / Travelbee Airport Inn · ออกจากโรงแรมตี 1</small></label></li><li><input type="checkbox" id="l1"><label for="l1"><b>ลางาน 9 และ 12 เม.ย.</b> <span class="due">ตอนนี้</span><small>13–15 เป็นวันหยุดสงกรานต์ · กลับถึงเช้า 15 ได้พัก 1 วัน</small></label></li></ul><h3 class="bk">จองก่อนไป 2–4 สัปดาห์</h3><ul class="check"><li><input type="checkbox" id="fe1"><label for="fe1"><b>เรือ OceanJet 2 เที่ยว</b> <span class="due">2–4 สัปดาห์ก่อน</span><small>9 เม.ย. Cebu Pier 1 → ตักบิลารัน รอบ 14:00 (สำรอง 15:20) · 14 เม.ย. ตักบิลารัน → Cebu รอบ 14:00 หรือ 15:20 · oceanjet.net · Tourist ~960 เปโซ/คน/เที่ยว</small></label></li><li><input type="checkbox" id="tr1"><label for="tr1"><b>รถเหมาครึ่งวันเที่ยวบก 13 เม.ย.</b> <span class="due">1–2 สัปดาห์ก่อน</span><small>Chocolate Hills + Bilar + Loboc · จองผ่านโรงแรม · วันที่ 12 ไปทาร์เซียร์ใช้รถคันเดียวกันได้</small></label></li></ul><h3 class="bk">จองหน้างาน</h3><ul class="check"><li><input type="checkbox" id="b9"><label for="b9"><b>มอไซ / รถ</b> <span class="due">หน้างาน</span><small>เช่ามอไซที่โรงแรม ไป Napaling ~15 นาที · Grab ที่เซบู</small></label></li></ul><h3 class="bk">ของที่ต้องเตรียม</h3><ul class="check"><li><input type="checkbox" id="b11"><label for="b11"><b>ลงทะเบียน eTravel</b> <span class="due">ภายใน 72 ชม. ก่อนบิน</span><small>ลงทะเบียนเข้าฟิลิปปินส์ออนไลน์ ฟรี ได้ QR โชว์ตอนเข้าเมือง</small></label></li><li><input type="checkbox" id="b12"><label for="b12"><b>ใบขับขี่สากล (IDP)</b> <span class="due">ก่อนบิน</span><small>ขี่มอไซที่นั่นต้องมี ไม่งั้นโดนเรียก/ประกันไม่จ่าย · ใส่หมวกด้วย</small></label></li><li><input type="checkbox" id="b13"><label for="b13"><b>ประกันเดินทาง</b> <span class="due">ก่อนบิน</span><small>ให้คุ้มครองฟรีไดฟ์ + สคูบา</small></label></li><li><input type="checkbox" id="b14"><label for="b14"><b>eSIM / ซิมท้องถิ่น</b> <span class="due">ก่อนบิน</span><small></small></label></li><li><input type="checkbox" id="b15"><label for="b15"><b>เงินสดเปโซ</b> <span class="due">แลกก่อนไป + ที่สนามบิน</span><small>ค่าเขตอนุรักษ์ ค่าเรือเล็ก Napaling ร้านแถวหาด จ่ายเงินสดเกือบหมด</small></label></li><li><input type="checkbox" id="b16"><label for="b16"><b>อุปกรณ์ดำน้ำ</b> <span class="due">ก่อนบิน</span><small>ฟินยาวใส่ถุงฟิน (โหลด Special Baggage) · หน้ากาก สน็อร์เกิล ชุด ทุ่น+ธง ถือขึ้นเครื่อง ≤10 กก./คน · ครีมกันแดดไม่ทำร้ายปะการัง · ยาแก้เมาเรือ</small></label></li></ul></div>
-
-<h2 id="money">งบ<small>สองคนรวมกัน · ตั๋วเป็นยอดจ่ายจริง ที่เหลือประมาณ (1 เปโซ ≈ 0.54 บาท)</small></h2>
-<div class="card scroll"><table><tbody>
-<tr><td>ตั๋วเครื่องบิน ✓</td><td class="muted">Cebu Pacific ขาไป 8,738 (FMxxxx) + ขากลับ 11,047.08 เปโซ ~5,900 (EMxxxx)</td><td class="r">14,638</td></tr>
-<tr><td>ถุงฟิน</td><td class="muted">CEB Special Baggage 20 กก. 2 ขา × 3,500 เปโซ · ใบเดียวแชร์ 2 คน</td><td class="r">~4,000</td></tr>
-<tr><td>ที่พัก 6 คืน</td><td class="muted">ปังเลา 5 คืน ~11,000–14,000 + มักตัน 1 คืน ~1,200–1,800</td><td class="r">~12,200 – 15,800</td></tr>
-<tr><td>เรือ + รถ</td><td class="muted">OceanJet 2 เที่ยว · แท็กซี่/Grab · เหมารถเที่ยวบก</td><td class="r">~4,500 – 5,500</td></tr>
-<tr><td>ดำน้ำ 4 วัน</td><td class="muted">ฟรีไดฟ์ 2 วัน (บาลิคาซัก / ปามิลากัน หรือ Line Training) + Napaling + Scuba 2 ไดฟ์</td><td class="r">~14,000 – 18,000</td></tr>
-<tr><td>กิน + ค่าเข้า</td><td class="muted">อาหาร เครื่องดื่ม ทาร์เซียร์ Chocolate Hills 7 วัน</td><td class="r">~7,500 – 9,500</td></tr>
-<tr><td>ประกัน + eSIM</td><td class="muted">ประกันคุ้มครองดำน้ำ 2 คน + eSIM 2 เครื่อง</td><td class="r">~1,500 – 2,500</td></tr>
-</tbody></table></div>
+</ul></section>
+</div>
+<div class="food">
+  <figure><img loading="lazy" src="/img/wm/1280px-Lechon-Cebu-1-6b575333.webp" alt=""><figcaption><b>Lechon (เลชอน)</b> หมูหันสูตรเซบู หนังกรอบ ไส้ยัดตะไคร้ ไม่ต้องจิ้มซอส · ร้านดังในเซบูอย่าง Rico's Lechon / Zubuchon แวะได้เย็นวันที่ 14 ก่อนเข้าโรงแรมมักตัน<br><span class="credit">ภาพ: <a href="https://commons.wikimedia.org/wiki/File:Lechon_Cebu_1.jpg" target="_blank" rel="noopener">Bim24 · CC BY-SA 4.0</a></span></figcaption></figure>
+  <figure><img loading="lazy" src="/img/wm/1280px-KINILAW-28Carcar-2C-Cebu-29-7c4d1541.webp" alt=""><figcaption><b>Kinilaw (คินิลอว์)</b> ปลาดิบหมักน้ำส้มสายชู มะนาว พริก หอมแดง คล้ายเซวิเช่ · กินริมหาดหลังดำน้ำ<br><span class="credit">ภาพ: <a href="https://commons.wikimedia.org/wiki/File:KINILAW_(Carcar,_Cebu).jpg" target="_blank" rel="noopener">whologwhy · CC BY 2.0</a></span></figcaption></figure>
+</div>
+</div>
+</section>
+<section class="zone" id="money" data-tab="งบ">
+<header class="zhead"><span class="ze" aria-hidden="true">💰</span><h2>งบ<small>สองคนรวมกัน · ตั๋วเป็นยอดจ่ายจริง ที่เหลือประมาณ (1 เปโซ ≈ 0.54 บาท)</small></h2></header>
+<div class="card"><ul class="bars"><li><div class="bl"><b>ตั๋วเครื่องบิน ✓</b><span>Cebu Pacific ขาไป 8,738 (FMxxxx) + ขากลับ 11,047.08 เปโซ ~5,900 (EMxxxx)</span></div><div class="bv">14,638</div><div class="bb"><i style="width:91.5%"></i></div></li><li><div class="bl"><b>ถุงฟิน</b><span>CEB Special Baggage 20 กก. 2 ขา × 3,500 เปโซ · ใบเดียวแชร์ 2 คน</span></div><div class="bv">~4,000</div><div class="bb"><i style="width:25.0%"></i></div></li><li><div class="bl"><b>ที่พัก 6 คืน</b><span>ปังเลา 5 คืน ~11,000–14,000 + มักตัน 1 คืน ~1,200–1,800</span></div><div class="bv">~12,200–15,800</div><div class="bb"><i style="width:87.5%"></i></div></li><li><div class="bl"><b>เรือ + รถ</b><span>OceanJet 2 เที่ยว · แท็กซี่/Grab · เหมารถเที่ยวบก</span></div><div class="bv">~4,500–5,500</div><div class="bb"><i style="width:31.2%"></i></div></li><li><div class="bl"><b>ดำน้ำ 4 วัน</b><span>ฟรีไดฟ์ 2 วัน (บาลิคาซัก / ปามิลากัน หรือ Line Training) + Napaling + Scuba 2 ไดฟ์</span></div><div class="bv">~14,000–18,000</div><div class="bb"><i style="width:100.0%"></i></div></li><li><div class="bl"><b>กิน + ค่าเข้า</b><span>อาหาร เครื่องดื่ม ทาร์เซียร์ Chocolate Hills 7 วัน</span></div><div class="bv">~7,500–9,500</div><div class="bb"><i style="width:53.1%"></i></div></li><li><div class="bl"><b>ประกัน + eSIM</b><span>ประกันคุ้มครองดำน้ำ 2 คน + eSIM 2 เครื่อง</span></div><div class="bv">~1,500–2,500</div><div class="bb"><i style="width:12.5%"></i></div></li></ul></div>
 <div class="total"><span>รวมทั้งทริป</span><b data-t="costFull">~64,000 ฿</b></div>
 <p class="muted" style="font-size:14px">ช่วงประมาณ ~58,300 – 69,900 บาท (ไม่รวมช้อปปิ้ง) · ตกคนละ <span data-t="pp2">~32,000</span> บาท · พกเปโซเงินสดไว้เยอะหน่อย</p>
-
+</section>
 <footer>ภาพสถานที่และอาหารจาก Wikimedia Commons (เครดิตใต้ภาพ) · ปกคลิปจาก YouTube ของเจ้าของคลิป · <a href="../">กลับหน้ารวมทริป</a></footer>
 </main>
-<script src="../trips.js"></script>
-<script src="../travel.js"></script>
+<script src="../trips.js?v=20261222c"></script>
+<script src="../travel.js?v=20261222c"></script>
 <script>
-document.querySelectorAll('#checklist input').forEach(c=>{const k='ph-'+c.id;try{const v=localStorage.getItem(k);if(v!==null)c.checked=v==='1'}catch(e){}c.addEventListener('change',()=>{try{localStorage.setItem(k,c.checked?'1':'0')}catch(e){}})});
+// remember checklist ticks on this device · items marked data-done are booked and always stay ticked
+(function(){const box=[...document.querySelectorAll('#checklist input')],f=document.getElementById('pfill'),t=document.getElementById('ptext');
+function upd(){const d=box.filter(c=>c.checked).length;if(f)f.style.width=(d*100/box.length)+'%';if(t)t.textContent='เสร็จแล้ว '+d+' / '+box.length}
+box.forEach(c=>{const k='ph-'+c.id;if(c.hasAttribute('data-done')){c.checked=true}else{try{const v=localStorage.getItem(k);if(v!==null)c.checked=v==='1'}catch(e){}}
+c.addEventListener('change',()=>{if(c.hasAttribute('data-done')){c.checked=true}else{try{localStorage.setItem(k,c.checked?'1':'0')}catch(e){}}upd()})});upd()})();
 </script>
-</body></html>
+</body>
+</html>
