@@ -42,3 +42,14 @@
     el.textContent=d>1?'อีก '+d+' วัน':d===1?'พรุ่งนี้!':d>=-10?'กำลังเที่ยว':'';
   });
 })();
+// v2 pages: sticky jump tabs highlight + open a day when jumped to
+(function(){
+  const nav=document.querySelector('.jump');
+  if(nav){const links=[...nav.querySelectorAll('a')];const map=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));
+    const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.removeAttribute('aria-current'));const a=map.get(e.target.id);if(a){a.setAttribute('aria-current','true');nav.scrollTo({left:a.offsetLeft-nav.clientWidth/2+a.clientWidth/2,behavior:'smooth'})}}})},{rootMargin:'-45% 0px -50% 0px'});
+    document.querySelectorAll('.zone').forEach(z=>io.observe(z));
+    addEventListener('scroll',()=>{if(innerHeight+scrollY>=document.documentElement.scrollHeight-4){const a=links[links.length-1];links.forEach(x=>x.removeAttribute('aria-current'));a.setAttribute('aria-current','true')}},{passive:true});}
+  function openHash(){const h=location.hash.slice(1);const el=h&&document.getElementById(h);if(el&&el.tagName==='DETAILS')el.open=true}
+  document.querySelectorAll('.daystrip a').forEach(a=>a.addEventListener('click',()=>{const el=document.getElementById(a.getAttribute('href').slice(1));if(el)el.open=true}));
+  window.addEventListener('hashchange',openHash);openHash();
+})();
