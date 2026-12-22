@@ -11,7 +11,7 @@ window.TRIPS=[
   img:'/img/wm/1280px-Reflection-of-Tilicho-glacier-on-Tilicho-lake-at-4919-6b2c3b04.webp'},
  {slug:'sichuan',year:2027,name:'Snow & Spice',place:'เฉิงตู · ง้อไบ๊ · เล่อซาน · ชิงเฉิงซาน',country:'จีน',start:'2026-12-31',end:'2027-01-06',when:'31 ธ.ค. 2026 – 6 ม.ค. 2027',days:7,cost:51788,price:'~52k ฿ สองคน',status:'จองครบ',tags:['เคาท์ดาวน์','เดินเขาหิมะ','พระใหญ่','บาร์ริมน้ำ','หม่าล่า'],
   img:'/img/wm/1280px-Golden-Summit-28Jinding-29-2817264931860-29-0e435267.webp'},
- {slug:'philippines',name:'Philippines Freedive',year:2027,place:'ปังเลา, โบโฮล + เมืองเซบู',country:'ฟิลิปปินส์',start:'2027-04-09',end:'2027-04-15',when:'9 – 15 เม.ย.',days:7,cost:59000,price:'~59k ฿ สองคน',status:'จองตั๋วแล้ว · ยังไม่จองที่พัก',tags:['ฟรีไดฟ์','เต่า','ลิงทาร์เซียร์'],
+ {slug:'philippines',name:'Philippines Freedive',year:2027,place:'ปังเลา, โบโฮล + เมืองเซบู',country:'ฟิลิปปินส์',start:'2027-04-09',end:'2027-04-15',when:'9 – 15 เม.ย.',days:7,cost:57000,price:'~57k ฿ สองคน',status:'จองตั๋ว + ที่พักปังเลาแล้ว · เหลือที่พักเซบู',tags:['ฟรีไดฟ์','เต่า','ลิงทาร์เซียร์'],
   img:'/img/wm/1280px-Balicasag-Marine-Sanctuary-2C-Bohol-2C-Philippines-01-db251bc1.webp'},
  {slug:'bali',year:2027,name:'Dolphins at Dawn',place:'ลอวีนา + เปอมูเตรัน + เมินจางัน',country:'อินโดนีเซีย',start:'2027-07-17',end:'2027-07-21',when:'~17 – 21 ก.ค.',days:5,cost:55000,price:'~55k ฿ สองคน',status:'ร่างแพลน',tags:['ว่ายกับโลมา','ฟรีไดฟ์','ดำน้ำทุกวัน'],
   img:'/img/wm/1280px-Ile-de-Menjangan-282f2857.webp'},
