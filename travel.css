@@ -127,7 +127,7 @@ footer a{color:var(--soft)}
 .toast.on{opacity:1;transform:translateX(-50%)}
 
 /* field mode: hide photos & videos for quick use on the road */
-body.field .day .ph,body.field .day .credit,body.field .yt,body.field .hero,body.field .profile,body.field .stats{display:none}
+body.field .day .ph,body.field .day .credit,body.field .yt,body.field .pics,body.field .hero,body.field .profile,body.field .stats{display:none}
 body.field .sched{border-top:0}
 
 @media (max-width:560px){
@@ -231,6 +231,14 @@ body.field .sched{border-top:0}
 .course .where{margin:8px 0 4px;font-size:14px;color:var(--soft)}
 .course .dish li{border-bottom:1px dotted var(--line)}
 .cloth .yt-row{margin:16px 0 0}
+.pics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 10px;margin:10px 0 6px}
+@media(min-width:700px){.pics{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.pics figure{margin:0;min-width:0}
+.pics figure.big{grid-column:span 2}
+.pics img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:var(--zs)}
+.pics figcaption{font-size:13px;line-height:1.35;margin-top:5px;overflow-wrap:anywhere}
+.pics figcaption b{display:block;font-weight:600}
+.pics .credit{display:block}
 /* budget bars */
 .bars{list-style:none;margin:0;padding:0}
 .bars li{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:10px 0;border-bottom:1px solid var(--line)}
