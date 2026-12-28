@@ -1035,6 +1035,28 @@ TRIPS = [
         'ไม่มีบินตรง ต่อเครื่องที่กวางโจว/ปักกิ่ง อัลมาตี หรือดูไบ · กระโจมบนที่สูงใช้ส้วมหลุม ไม่มีน้ำอุ่น · พกดอลลาร์ใบใหม่ไม่มีรอยไปแลกเป็นซอม'],
   money=[('ตั๋วเครื่องบิน','BKK ⇄ บิชเคก ต่อเครื่อง · เช็กจริง ก.ค. 2027 ~$1,700 / 2 คน (เจมิไนตั้งไว้ต่ำ)',52000,70000),('4x4 + คนขับ 11 วัน','~$100–150 ต่อวัน รวมน้ำมัน + รถ UAZ ลงจาก Altyn Arashan',36000,54000),('เทรค Ala-Kul 3 วัน','ไกด์ + กระโจม Sirota + เกสต์เฮาส์ Altyn Arashan + ค่าอุทยาน',12000,18000),('ที่พักอื่น 9 คืน','โรงแรม บิชเคก / Karakol / Naryn + กระโจม Kel-Suu / Song-Kul รวมมื้อในแคมป์',16000,24000),('อาหาร + กิจกรรม + เอกสาร','ขี่ม้า · เรือ Kel-Suu · นกอินทรี · Border Permit · e-Visa · ประกัน',15000,22000)],
  ),
+ dict(slug='sichuan', name='Sichuan · Emei, Leshan & Qingcheng', th='เสฉวน', title='Snow & Spice', country='จีน', accent='#B23A26', soft='#F5DED8',
+  days='7 วัน 6 คืน', daysMin=7, budgetMin=46000, budgetMax=58000, price='~46k – 58k ฿', peak='ธ.ค. – ก.พ.', peakNote='หิมะบนยอดง้อไบ๊ อากาศเย็นเหมาะเดินเขา', style='Hike · Food · City',
+  tagline='เดินบันไดหิมะขึ้นยอดทองง้อไบ๊ 3,079 ม. ไหว้พระใหญ่เล่อซาน เดินเขาเต๋าชิงเฉิง แล้วกลับมากินหม่าล่าและนั่งบาร์ริมน้ำที่เฉิงตู',
+  note='บินตรงไปเฉิงตู นั่งรถไฟความเร็วสูงวนเสฉวน เดินบันไดหิมะขึ้นยอดทองง้อไบ๊ ไหว้พระใหญ่เล่อซาน เดินหน้าเขาชิงเฉิง ปิดท้ายกินหม่าล่าและบาร์ริมน้ำในเฉิงตู',
+  hero=img('4/4f/Golden_Summit_%28Jinding%29_%2817264931860%29.jpg','Golden_Summit_(Jinding)_(17264931860).jpg','Min Zhou · CC BY 2.0'),
+  route=['กรุงเทพฯ','✈ บินตรง ~3 ชม.','เฉิงตู','🚄','เอ๋อเหมยซาน','🚄','เล่อซาน','🚄','ชิงเฉิงซาน','🚄','เฉิงตู'],
+  do=[
+   ('ยอดทองง้อไบ๊ ⭐','3,079 ม. · ภาพปก','ขึ้นรถบัสอุทยานแต่เช้า เดินบันไดหิมะต่อกระเช้าขึ้นยอดทอง ลุ้นทะเลเมฆกับพระอาทิตย์', img('d/de/Elephant_statues_in_the_fog_on_the_steps_of_the_temple_atop_Mount_Emei.jpg','Elephant_statues_in_the_fog_on_the_steps_of_the_temple_atop_Mount_Emei.jpg','PieCam · CC BY-SA 4.0'),''),
+   ('วัดเป้ากั๋ว','ตีนเขาง้อไบ๊','วัดแรกของทางขึ้นง้อไบ๊ เดินเล่นวันก่อนขึ้นเขา แล้วไปกินถนนอาหารแถวนั้น', img('8/84/Baoguosi.jpg','Baoguosi.jpg','Gisling · CC BY 2.5'),''),
+   ('พระใหญ่เล่อซาน','สูง 71 ม. · มรดกโลก','พระพุทธรูปแกะหน้าผาริมแม่น้ำ เดินบันไดเก้าโค้งลงไปถึงพระบาท หรือนั่งเรือดูทั้งองค์', img('https://upload.wikimedia.org/wikipedia/commons/3/38/Leshan_Buddha_Statue_View.JPG','Leshan_Buddha_Statue_View.JPG','Ariel Steiner · CC BY-SA 2.5'),''),
+   ('หน้าเขาชิงเฉิง','ต้นกำเนิดลัทธิเต๋า','ขึ้นกระเช้าตัดช่วงชัน ไต่บันไดหินไปศาลาเหล่าจวินเก๋อ 1,260 ม. วิวเปิดเหนือที่ราบเสฉวน', img('d/d4/%E9%9D%92%E5%9F%8E%E5%B1%B1%E8%80%81%E5%90%9B%E9%98%81_Mount_Qingcheng_1.jpg','青城山老君阁_Mount_Qingcheng_1.jpg','JianEn Yu · CC BY 2.0'),''),
+   ('ตึกแฝดเทียนฟู่','เฉิงตูใต้ · ย่านเจียวจื่อ','ตึกแฝดเปิดไฟตอนค่ำ เป็นจุดเคาท์ดาวน์ปีใหม่ของเมือง', img('d/d5/Tianfu_Financial_Center_2.jpg','Tianfu_Financial_Center_2.jpg','Kkkev999 · CC BY-SA 4.0'),''),
+   ('หม่าล่าทั้งทริป','เฉิงตู · เอ๋อเหมย · เล่อซาน','หม้อไฟเสฉวน โป๋โป๋จี เป็ดหนังหวาน เต้าหู้ขน ซุปเนื้อสมุนไพร แล้วปิดคืนที่บาร์ริมแม่น้ำจินเจียง', img('https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Chongqing.Original_Sichuan_hotpot_base.jpg/500px-Chongqing.Original_Sichuan_hotpot_base.jpg','Chongqing.Original_Sichuan_hotpot_base.jpg','Popolon · CC BY-SA 3.0'),'ภาพประกอบ: หม้อไฟฉงชิ่ง'),
+  ],
+  know=['พาสปอร์ตไทยเข้าจีนไม่ต้องขอวีซ่า อยู่ได้ไม่เกิน 30 วัน พาสปอร์ตต้องเหลืออายุ 6 เดือนขึ้นไป',
+        'ยอดง้อไบ๊หน้าหนาวติดลบ บันไดเป็นน้ำแข็ง ซื้อแผ่นกันลื่นรองเท้าที่ตีนเขาได้ · กระเช้าลงจากยอดทองรอบท้ายราวบ่ายสามครึ่ง',
+        'ผูกบัตรกับ Alipay + WeChat Pay ก่อนไป ร้านเล็ก Didi รถบัสอุทยาน จ่ายผ่านแอปเกือบหมด',
+        'eSIM แบบโรมมิ่งผ่านฮ่องกงใช้ Google / LINE ได้ ไม่ต้องใช้ VPN',
+        'รถไฟความเร็วสูงกับตั๋วเข้าง้อไบ๊ พระใหญ่ จองออนไลน์ด้วยชื่อจริงตามพาสปอร์ต (Trip.com)',
+        'เลี่ยงตรุษจีนกับวันชาติจีน 1–7 ต.ค. คนแน่นทุกเขา'],
+  money=[('ตั๋วเครื่องบิน','BKK ⇄ เฉิงตูเทียนฟู่ บินตรง รวมโหลด · ราคาจริงช่วงปีใหม่ 2027 ~25k',20000,26000),('ที่พัก 6 คืน','เฉิงตู · เอ๋อเหมยซาน · เล่อซาน · ชิงเฉิงซาน · ราคาจริง ธ.ค. 2026 ~10k',9000,12000),('รถไฟความเร็วสูง 5 ขา','เฉิงตู → เอ๋อเหมย → เล่อซาน → ชิงเฉิง → เฉิงตู',2400,2600),('ค่าเข้า + รถบัส + กระเช้า','ง้อไบ๊ · พระใหญ่ + เรือ · หน้าเขาชิงเฉิง',4900,5400),('อาหาร + บาร์ 7 วัน','หม้อไฟ สตรีทฟู้ด บาร์ริมน้ำ',6500,8000),('เดินทางในเมือง + อื่นๆ','Didi · Metro · eSIM · แผ่นกันลื่น',3200,4000)],
+ ),
 ]
 
 # sanity: budget lines must sum to budgetMin
@@ -1050,7 +1072,7 @@ def credit_link(i):
 
 def page(t, n):
     h = t['hero']
-    route = ''.join(f'<i>{E(x)}</i>' if (x.startswith(('✈','🚐','⛴','🥾','🚙','🚤','⛵','🚌'))) else f'<span>{E(x)}</span>' for x in t['route'])
+    route = ''.join(f'<i>{E(x)}</i>' if (x.startswith(('✈','🚐','⛴','🥾','🚙','🚤','⛵','🚌','🚄'))) else f'<span>{E(x)}</span>' for x in t['route'])
     cards = []
     for (ttl, where, desc, im, cap) in t['do']:
         pic = f'<img loading="lazy" src="{im["src"]}" alt="">' if im else ''
@@ -1146,7 +1168,7 @@ MONTHS = {
  'galapagos': R(1,12), 'ningaloo': R(4,10), 'kilsby-sinkhole': R(12,3), 'egypt': R(10,4),
  'mexico': R(11,9), 'iceland-greenland': [7,8], 'tonga-nz': [8,9], 'nepal-holi': [3],
  'madagascar': [9,10], 'fiordland-cruise': R(12,2), 'south-africa': [3,4,5,9,10,11], 'baja-orca': R(5,7),
- 'japan-alps-trek': [9,10], 'kyrgyzstan': [7,8,9],
+ 'japan-alps-trek': [9,10], 'kyrgyzstan': [7,8,9], 'sichuan': [12,1,2],
 }
 missing = [t['slug'] for t in TRIPS if t['slug'] not in MONTHS]
 assert not missing, ('add MONTHS for', missing)
